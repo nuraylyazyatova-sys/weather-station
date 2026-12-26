@@ -1,0 +1,1 @@
+ALERT_TEMP = 35
